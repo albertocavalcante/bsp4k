@@ -6,7 +6,7 @@ kotlinx-io = "0.7.0"
 jsonrpc4k = "0.1.0-SNAPSHOT"
 
 # Conformance (jvmTest only, never published)
-smithy = "1.49.0"
+smithy = "1.75.1"
 
 # Linting
 detekt = "1.23.8"
